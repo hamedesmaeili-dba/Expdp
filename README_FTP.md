@@ -239,13 +239,13 @@ Run the desired backup mode:
 
 ```bash
 # Hourly full export
-./oracle_expdp_backup.sh -h
+./backup2ftp.sh -h
 
 # Daily data-only export
-./oracle_expdp_backup.sh -d
+./backup2ftp.sh -d
 
 # Weekly metadata-only export
-./oracle_expdp_backup.sh -w
+./backup2ftp.sh -w
 ```
 
 ## Logging
